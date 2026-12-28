@@ -1,7 +1,5 @@
-# merge-sorted-arrays
-TypeScript project to merge three sorted arrays into ascending order without using sort(), with Jest unit tests.
-
 # Merge Sorted Arrays (TypeScript)
+
 A TypeScript implementation of `merge(collection_1, collection_2, collection_3)` that combines three sorted integer arrays into a single array sorted in ascending order **without using any built-in `sort()` function**.
 
 ## Problem Constraints
@@ -28,6 +26,3 @@ Clone the repository and install dependencies:
 git clone [https://github.com/](https://github.com/)<your-username>/merge-sorted-arrays.git
 cd merge-sorted-arrays
 npm install
-
-## Note: 
-As a first-year student, this is my first time setting up a TypeScript project with Jest. Since I’m currently away from my laptop during the New Year holiday, I created this repository directly via GitHub on mobile without running the tests locally yet. I’m happy to verify, debug, or update anything if needed once I’m back at my computer.
