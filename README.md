@@ -22,7 +22,19 @@ At each step, the smallest value among the three pointers is pushed into the res
 ## Setup Dependencies
 Clone the repository and install dependencies:
 
-```bash
-git clone [https://github.com/](https://github.com/)<your-username>/merge-sorted-arrays.git
-cd merge-sorted-arrays
-npm install
+    git clone https://github.com/patthiraM/merge-sorted-arrays.git
+    cd merge-sorted-arrays
+    npm install
+
+## How to Run the Code
+Compile TypeScript and execute `src/index.ts`:
+
+    npm start
+
+## How to Run Unit Tests
+Run the Jest test suite (`tests/merge.test.ts`):
+
+    npm test
+
+## Note
+As a first-year student, this is my first time setting up a TypeScript project with Jest. Since I’m currently away from my laptop during the New Year holiday, I created this repository directly via GitHub on mobile without running the tests locally yet. I’m happy to verify, debug, or update anything if needed once I’m back at my computer.
